@@ -104,11 +104,3 @@ Effect execution goes through the **effect chain** (`EffectTracker`, `EnchantEff
 | `plugin_data/.../enchantments.yml` | Server copy of enchant definitions (after install / reload) |
 
 After editing plugin resources, use **`/me reload`** or restart the server as appropriate.
-
----
-
-## Wiki roadmap (optional next pages)
-
-- **Enchant YAML reference** — triggers, conditions, effects (`USE_SOUL`, `MESSAGE`, …)
-- **Armor set YAML cookbook** — copy-paste templates
-- **Permissions & commands** — full tables from `plugin.yml` + locale
